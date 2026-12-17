@@ -25,8 +25,8 @@
        ++++++-÷÷∞≈≠≠÷++              ++≠÷÷÷÷÷÷-++++++                 |--Core.lang.... Python, Typescipt
      +++++-÷÷÷÷÷÷-++÷÷÷÷+     ++++     +÷≠≈≈÷÷÷≠≠≠÷÷÷÷+++++           |--Core.Frame... LangChain, LangGraph, Pytouch, Pandas
     ++-÷÷÷≠≠≠≠÷÷÷≠≈≈≠≠≠÷+   π++≈∞+++   +≠≠≠≠≠≈÷≠≠÷≠≠≠≠≠÷≠÷-+      
-    +≠≠≈≠≠≠≠÷÷≠≠÷≠≠≠≠÷÷÷++     +π+    ++≠≠÷≠≠÷≠÷≠≠≠≠≠≠≠≈∞÷≠+      Core.Database....... Postgres, MySQL, MongoDB, Supabase, VectorDB
-    ++÷≈÷≈≠≠≠÷÷÷÷≠-≈≠≠≠≠÷÷+     +∞+    +≠÷≠≠≠÷÷÷≠≠≠≠≠≠≠≠≈÷≠÷++    Core.Tool........... git, github-Action Postman, Terminal, Docker...
+    +≠≠≈≠≠≠≠÷÷≠≠÷≠≠≠≠÷÷÷++     +π+    ++≠≠÷≠≠÷≠÷≠≠≠≠≠≠≠≈∞÷≠+      Core.Database....... Postgres, MySQL, Supabase, VectorDB
+    ++÷≈÷≈≠≠≠÷÷÷÷≠-≈≠≠≠≠÷÷+     +∞+    +≠÷≠≠≠÷÷÷≠≠≠≠≠≠≠≠≈÷≠÷++    Core.Tool........... git, github-Action Postman, Docker...
     +÷÷≠÷÷≠≠≠÷≠≠≠≠÷÷≠÷≠≠÷÷+≠    + +≠  ÷+≠≠≠÷≠÷≠÷≠≠≠≠≠≠≠≈≠-≈÷÷+    Core.Methodology.... Scrum, Kanban, Waterfall...
     +÷÷÷∞-≠≠≠≠÷÷÷≠≠÷≠≠≠≠÷÷++   +÷≈-+  +-≠≠≠÷÷≠÷≈≠≠≠≠≠≠≠≈+∞÷÷÷+ 
     ÷≠≠÷∞+≠≠≠≠÷÷≠÷≠≠÷≠≠≠≠≠÷+  ++≈ ≈+≈ +≠≠≠≠≠≠÷≈≠≠≠≠≠≠≠≈÷+∞÷÷÷- 
